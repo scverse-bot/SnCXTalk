@@ -1,0 +1,43 @@
+{
+  "template": "https://github.com/scverse/cookiecutter-scverse",
+  "commit": "7e056bdb145ba1b4c2dbdadea9e8babf9fbc1d5f",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "SnCXTalk",
+      "package_name": "sncxtalk",
+      "project_description": "Package to infer SASP-driven crosstalk from single-cell omics.",
+      "author_full_name": "Axel A. Almet",
+      "author_email": "axelalmet@gmail.com",
+      "github_user": "axelalmet",
+      "github_repo": "SnCXTalk",
+      "license": "MIT License",
+      "ide_integration": true,
+      "_copy_without_render": [
+        ".github/workflows/build.yaml",
+        ".github/workflows/test.yaml",
+        "docs/_templates/autosummary/**.rst"
+      ],
+      "_exclude_on_template_update": [
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.md",
+        "docs/api.md",
+        "docs/index.md",
+        "docs/notebooks/example.ipynb",
+        "docs/references.bib",
+        "docs/references.md",
+        "src/**",
+        "tests/**"
+      ],
+      "_render_devdocs": false,
+      "_jinja2_env_vars": {
+        "lstrip_blocks": true,
+        "trim_blocks": true
+      },
+      "_template": "https://github.com/scverse/cookiecutter-scverse",
+      "_commit": "7e056bdb145ba1b4c2dbdadea9e8babf9fbc1d5f"
+    }
+  },
+  "directory": null
+}
